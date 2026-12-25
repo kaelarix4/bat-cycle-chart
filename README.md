@@ -1,0 +1,1 @@
+Reads battery cycle count and threshold from env vars and prints an ASCII bar chart. Exits non-zero when env values are missing or out of bounds.
