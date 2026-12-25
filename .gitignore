@@ -1,0 +1,8 @@
+# bat-cycle-chart (kaelarix4) local ignores
+*.log
+.DS_Store
+build/
+*.swp
+coverage/
+Thumbs.db
+dist/
